@@ -4,6 +4,8 @@ A personal finance tracker database built with PostgreSQL 16.
 Designed to replace manual Excel tracking with a structured, 
 queryable relational database.
 
+**Status:** finished first version (database only). The application built later is [finance-tracker](https://github.com/thunderfruit/finance-tracker).
+
 ## Features
 
 - Track income, expenses, and transfers between accounts
@@ -38,29 +40,20 @@ conceptual → logical → physical → design decisions).
 ## Project Structure
 
 ```
-finance-tracker-db/
-├── sql/
-│   ├── 01_schema.sql       # ENUM type + CREATE TABLE statements
-│   ├── 02_trigger.sql      # Amount sign validation trigger
-│   └── 03_test_data.sql    # Fake demo data for testing only
-├── docs/
-│   ├── 01_planning.md
-│   ├── 02_requirements.md
-│   ├── 03_conceptual_model.png
-│   ├── 04_logical_model.md
-│   ├── 05_physical_model.md
-│   └── 06_design_decisions.md
-├── .env.example            # Environment variable template
-├── .gitignore
-└── README.md
+finance-tracker-v0-db/
+├── sql/        01_schema, 02_trigger, 03_test_data (fake demo data)
+├── queries/    balance, movements, summaries, insert templates
+├── docs/       planning, requirements, logical and physical model, design decisions
+├── diagrams/   conceptual model (.jpg and StarUML .mdj)
+└── .env.example
 ```
 
 ## Local Setup
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/thunderfruit/finance-tracker-db.git
-cd finance-tracker-db
+git clone https://github.com/thunderfruit/finance-tracker-v0-db.git
+cd finance-tracker-v0-db
 ```
 
 ### 2. Create your environment file
@@ -107,3 +100,7 @@ detailed reasoning behind every major schema decision, including:
 - No real personal data is committed to this repository
 - `sql/03_test_data.sql` contains fake demo values only
 - `.env` is git-ignored — never committed
+
+## License
+
+[MIT](LICENSE).
