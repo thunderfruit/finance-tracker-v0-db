@@ -1,5 +1,7 @@
 # Finance Tracker DB
 
+[Español](README.es.md)
+
 A personal finance tracker database built with PostgreSQL 16.
 Designed to replace manual Excel tracking with a structured, 
 queryable relational database.
